@@ -1,0 +1,45 @@
+ID,Qty,Route,Specification,Estimated grams each
+REF_motor,1,buy,"Reference only. NEMA 23 56 mm, 38.1 pilot, check your motor.",0.0
+REF_shaft,1,buy,Included with motor. 8 mm D shaft round keep-out.,0.0
+M_mount,1,print,47.14 square / 38.36 pilot. M5 nuts up.,13.52
+M_motor_nuts,4,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+M_spacer,1,print,Open service bay. Print ring down. Fit four loose registers.,9.12
+H_register,4,print,Centre spacer to first ring. Match registers to seats.,0.05
+M_hex_hub,1,buy,"Brass wheel hub 8 bore, round 12 x 12 then AF12 x 6. Verify at least 11.5 bore depth. Includes grub screws.",12.05
+A_sun,1,print,"Slide hex socket over stock hub. Tip up, local support under socket roof.",3.66
+H_tie,4,buy,M3 x 100 socket cap DIN 912,6.1
+H_tie_nut,4,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+A_ring,1,print,48 internal teeth. Keep same X datum on both stages.,20.25
+A_bridge,1,print,Towers up. Seat M3 nuts against pocket floors.,8.0
+A_cage_nut,3,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+A_cage_screw,3,buy,M3 x 20 socket cap DIN 912,1.67
+A_pin,3,buy,Smooth steel dowel 3 x 16. Select measured slip fit to bearing.,0.89
+A_planet_bearing_rear,3,buy,F623ZZ 3 x 10 x 4 flange 11.5 x 1.0. Verify flange width.,1.86
+A_planet_bearing_front,3,buy,F623ZZ 3 x 10 x 4 flange 11.5 x 1.0. Verify flange width.,1.86
+A_planet,3,print,18 teeth. F623 flanges out.,2.55
+A_pilot,1,buy,625ZZ bearing 5 x 16 x 5,4.99
+A_carrier,1,print,Pads down. Pilot pocket underneath. Use local support. Pilot seats on shoulder.,21.72
+B_ring,1,print,36 internal teeth. Keep same X datum on both stages.,25.8
+B_bridge,1,print,Towers up. Seat M3 nuts against pocket floors.,9.65
+B_cage_nut,4,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+B_cage_screw,4,buy,M3 x 25 socket cap DIN 912,1.94
+B_pin,4,buy,Smooth steel dowel 3 x 20. Select measured slip fit to bearing.,1.11
+B_planet_bearing_rear,4,buy,F623ZZ 3 x 10 x 4 flange 11.5 x 1.0. Verify flange width.,1.86
+B_planet_bearing_front,4,buy,F623ZZ 3 x 10 x 4 flange 11.5 x 1.0. Verify flange width.,1.86
+B_planet,4,print,12 teeth. F623 flanges out.,2.69
+B_pilot,1,buy,625ZZ bearing 5 x 16 x 5,4.99
+N_center_nut,1,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+B_carrier,1,print,Pads down. Pilot pocket underneath. Use local support. Pilot seats on shoulder.,17.45
+A_divider,1,print,6805 from front. Seat up.,11.74
+A_main,1,buy,6805 bearing 25 x 37 x 7,20.99
+A_retainer,1,print,Outer race retainer. Captured by B ring.,1.38
+B_frame_nut,4,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+B_cup,1,print,6803 pair. Seat up.,20.22
+B_main,2,buy,6803 bearing 17 x 26 x 5,6.99
+N_inner,1,print,Matched inner spacer,0.13
+N_outer,1,print,Matched outer spacer,0.19
+B_lid,1,print,Outer race retainer and fixed bracket seat.,2.99
+N_sleeve,1,print,Inner race sleeve. Check actual end float.,0.27
+N_flange,1,print,"45.8 OD. Nominal matched AF14, gauge first. Four M4 on 35 PCD. Hex socket up.",9.54
+N_arm_nut,4,buy,M4 DIN 934 hex nut AF7 height 3.2,0.75
+N_center_screw,1,buy,M5 x 30 socket cap DIN 912,6.84

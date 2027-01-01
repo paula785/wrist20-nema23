@@ -1,0 +1,21 @@
+Part,Qty,Note
+M_mount,1,47.14 square / 38.36 pilot. M5 nuts up.
+M_spacer,1,Open service bay. Print ring down. Fit four loose registers.
+H_register,4,Centre spacer to first ring. Match registers to seats.
+A_sun,1,"Slide hex socket over stock hub. Tip up, local support under socket roof."
+A_ring,1,48 internal teeth. Keep same X datum on both stages.
+A_bridge,1,Towers up. Seat M3 nuts against pocket floors.
+A_planet,3,18 teeth. F623 flanges out.
+A_carrier,1,Pads down. Pilot pocket underneath. Use local support. Pilot seats on shoulder.
+B_ring,1,36 internal teeth. Keep same X datum on both stages.
+B_bridge,1,Towers up. Seat M3 nuts against pocket floors.
+B_planet,4,12 teeth. F623 flanges out.
+B_carrier,1,Pads down. Pilot pocket underneath. Use local support. Pilot seats on shoulder.
+A_divider,1,6805 from front. Seat up.
+A_retainer,1,Outer race retainer. Captured by B ring.
+B_cup,1,6803 pair. Seat up.
+N_inner,1,Matched inner spacer
+N_outer,1,Matched outer spacer
+B_lid,1,Outer race retainer and fixed bracket seat.
+N_sleeve,1,Inner race sleeve. Check actual end float.
+N_flange,1,"45.8 OD. Nominal matched AF14, gauge first. Four M4 on 35 PCD. Hex socket up."

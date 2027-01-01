@@ -1,0 +1,1 @@
+1180 rigid instance pairs covered by static check. 941 relative-motion slice pairs bounded. 14 gear slice pairs assigned to the separate tooth sweep. Minimum non-mesh envelope gap 0.0181 mm, ideal CAD only.
