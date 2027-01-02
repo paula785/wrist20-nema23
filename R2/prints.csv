@@ -1,0 +1,24 @@
+Part,Qty,Note
+M_mount,1,47.14 square / 38.36 pilot. M5 nuts up.
+M_spacer,1,Ring down. Guard open motor bay externally.
+H_register,4,Centre spacer to first ring.
+M_driver,1,AF12.12 rear. Round pilot up.
+A_sun,1,Tip up. Check rear pilot roof.
+A_ring,1,48 internal teeth. Align +X datum.
+A_bridge,1,Posts up. Nuts against floors.
+A_spool,3,Outer race spacer. Verify shield clearance.
+A_planet,3,18 teeth. Flush bearings.
+A_face,1,Pads up to print. Pilot inserts through plate.
+A_carrier,1,Journal up. Pilot backing face flat.
+B_ring,1,36 internal teeth. Align +X datum.
+B_bridge,1,Posts up. Nuts against floors.
+B_spool,4,Outer race spacer. Verify shield clearance.
+B_planet,4,12 teeth. Flush bearings.
+B_face,1,Pads up to print. Pilot inserts through plate.
+B_carrier,1,Journal up. Pilot backing face flat.
+A_divider,1,6805 from front. Opposed tie pockets.
+A_retainer,1,Outer race retainer.
+B_cup,1,6805 pair. Seat up.
+B_lid,1,Fixed bracket seat.
+N_sleeve,1,Inner race sleeve. Select for end float.
+N_clamp,1,Bench washer. Replace with rigid arm plate at least 28 OD.

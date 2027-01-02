@@ -1,0 +1,18 @@
+# Purchasing for Egypt
+
+The [stock list](stock.csv) consolidates the hardware for one reducer. The [complete BOM](BOM.csv) also includes the motor and shaft as zero-mass CAD references. External mounting bolts, bracket, wiring, brake, guards and consumables depend on the robot. Check exact product drawings, availability and actual fit before printing. No custom steel, cut pins, drilled hubs or shortened screws are specified.
+
+| Purchase | Source to check | Acceptance check |
+|---|---|---|
+| One brass motor hub | [Micro Ohm Egypt, 8 mm × 18 mm](https://microohm-eg.com/8mm-hex-brass-motor-coupling-for-smart-robot-car-wheel-18mm-length/) · [dimension reference](https://www.harfington.com/products/p-1319299) | The Egyptian listing identifies bore and overall length. Check **12 mm across flats, 6 mm hex length, 12 × 12 mm round portion**, ≥11.5 mm usable bore and set-screw location on the flat. No published torque rating is assumed. Reject slip or poor concentricity. |
+| Fourteen 624ZZ | [Most Electronics Egypt](https://mostelectronic.com/shop/cnc-3d-printer-parts/bearings/624zz-bearing/) | 4 × 13 × 5 mm plain, two per planet. Verify pads and spacers clear shields. |
+| Two 625ZZ | [UGE Egypt, listed out of stock when checked](https://uge-one.com/product/ball-bearing-625zz-5x16x5mm/) · [Lancer3D](https://lancer3d.com/product/625zz-bearing/) | 5 × 16 × 5 mm pilot bearings, plain outer ring. |
+| Three 6805 / 61805 | [RS Egypt](https://eg.rsdelivers.com/product/skf/61805/skf-61805-1-row-ball-bearing-25-mm-id-37-mm-od/2867502) | 25 × 37 × 7 mm. Check shoulder clearances before substituting seals or shields. |
+| Three Ø4 × 25 and four Ø4 × 30 pins | [25 mm catalogue](https://www.trfastenings.com/Products/Catalogue/pins-and-keys/pins/Parallel-Dowel/ISO2338-h8-Tolerance/TR00033962-000) · [30 mm catalogue](https://www.trfastenings.com/products/Catalogue/Pins-and-keys/Pins/Parallel-Dowel/ISO2338-h8-Tolerance/TR00033964-000) · [Egypt enquiries](https://eg.enrgtechglobal.com/category/mechanical-fluid-power-tools/fasteners-fixings/pins-keys-retaining-clips/dowel-pins?view-type=grid) | Ask for smooth ground steel in finished lengths. Specify known strength and check against the load cases. h8 is a candidate tolerance only. Check every pin against the actual bearings for a close hand slip. An oversized m6 dowel can damage the bearing. |
+| Hex socket caps and nuts | [Palm General Supply](https://www.pgseg.com/product-socket-head-cap-screw-allen-1767cc7e.html) · [Egypt Bolt](https://egyptbolt.com/products.html?category=bolts) | DIN 912 head dimensions and DIN 934 nuts per [list](stock.csv). Confirm four each of **M3 × 60 and M3 × 70** before committing to the case. Measure under-head length, thread reach and nut height. |
+| Filament | [Fiberon PA612-CF15](https://fiberon.polymaker.com/product/pa612-cf15/) · [Cairo supplier](https://3dexpresscairo.com/product-category/filament/engineering-filament/) | Allow for gauges, supports and reprints. Condition before measuring. Weigh all actual parts, especially if using a denser grade. |
+| Input link | Unfilled Ø1.75 mm nylon filament | Measure diameter, condition and cut to 6.6 mm. Keep spares from the tested lot. |
+
+Egypt-facing catalogues can require imports. Local delivery, inventory and price are unconfirmed. If a stock item fails the gauges, adapt and recheck the printable interface before building. Never force a fit to achieve the paper specification.
+
+Get written stock confirmation first, particularly finished pins and longer tie screws. A catalogue size does not guarantee Egyptian shelf stock. Check full nut engagement with real lead chamfers. Do not machine, grind or cut metal to fit.

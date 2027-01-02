@@ -1,0 +1,50 @@
+ID,Qty,Route,Specification,Estimated grams each
+REF_motor,1,buy,"Reference only. NEMA 23 56 mm, 38.1 pilot, check your motor.",0.0
+REF_shaft,1,buy,Included with motor. 8 mm D shaft round keep-out.,0.0
+M_mount,1,print,47.14 square / 38.36 pilot. M5 nuts up.,15.34
+M_motor_nuts,4,buy,M5 DIN 934 hex nut AF8 height 4,1.12
+M_spacer,1,print,Ring down. Guard open motor bay externally.,11.73
+H_register,4,print,Centre spacer to first ring.,0.05
+M_hex_hub,1,buy,"Brass hub 8 bore, round 12 x 12 then AF12 x 6. Verify 11.5 bore depth. Includes grub screws.",12.05
+M_driver,1,print,AF12.12 rear. Round pilot up.,4.51
+M_link,1,buy,Unfilled nylon filament 1.75 x 6.6. Experimental sacrificial link.,0.02
+A_sun,1,print,Tip up. Check rear pilot roof.,6.37
+H_rear,4,buy,M3 x 70 socket cap DIN 912,4.44
+H_rear_nut,4,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+H_front,4,buy,M3 x 60 socket cap DIN 912,3.88
+H_front_nut,4,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+A_ring,1,print,48 internal teeth. Align +X datum.,27.68
+A_bridge,1,print,Posts up. Nuts against floors.,8.15
+A_cage_nut,3,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+A_cage_screw,3,buy,M3 x 25 socket cap DIN 912,1.94
+A_pin,3,buy,Smooth steel dowel 4 x 25. Verify slip fit.,2.46
+A_planet_bearing_rear,3,buy,624ZZ 4 x 13 x 5,3.04
+A_planet_bearing_front,3,buy,624ZZ 4 x 13 x 5,3.04
+A_spool,3,print,Outer race spacer. Verify shield clearance.,0.1
+A_planet,3,print,18 teeth. Flush bearings.,4.1
+A_pilot,1,buy,625ZZ bearing 5 x 16 x 5,4.99
+A_face,1,print,Pads up to print. Pilot inserts through plate.,6.7
+A_carrier,1,print,Journal up. Pilot backing face flat.,18.53
+B_ring,1,print,36 internal teeth. Align +X datum.,33.56
+B_bridge,1,print,Posts up. Nuts against floors.,9.49
+B_cage_nut,4,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+B_cage_screw,4,buy,M3 x 30 socket cap DIN 912,2.22
+B_pin,4,buy,Smooth steel dowel 4 x 30. Verify slip fit.,2.96
+B_planet_bearing_rear,4,buy,624ZZ 4 x 13 x 5,3.04
+B_planet_bearing_front,4,buy,624ZZ 4 x 13 x 5,3.04
+B_spool,4,print,Outer race spacer. Verify shield clearance.,0.29
+B_planet,4,print,12 teeth. Flush bearings.,3.84
+B_pilot,1,buy,625ZZ bearing 5 x 16 x 5,4.99
+B_face,1,print,Pads up to print. Pilot inserts through plate.,7.28
+N_arm_nut,4,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+B_carrier,1,print,Journal up. Pilot backing face flat.,15.89
+A_divider,1,print,6805 from front. Opposed tie pockets.,15.35
+A_main,1,buy,6805 bearing 25 x 37 x 7,20.99
+A_retainer,1,print,Outer race retainer.,1.68
+B_frame_nut,4,buy,M3 DIN 934 hex nut AF5.5 height 2.4,0.36
+B_cup,1,print,6805 pair. Seat up.,23.59
+B_main,2,buy,6805 bearing 25 x 37 x 7,20.99
+B_lid,1,print,Fixed bracket seat.,4.45
+N_sleeve,1,print,Inner race sleeve. Select for end float.,0.7
+N_clamp,1,print,Bench washer. Replace with rigid arm plate at least 28 OD.,1.55
+N_bench,4,buy,M3 x 30 socket cap DIN 912,2.22

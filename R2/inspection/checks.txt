@@ -1,0 +1,104 @@
+A_bridge                 closed, one solid   [53.  52.6 19.4] mm
+A_carrier                closed, one solid   [52.3 50.8 45.3] mm
+A_divider                closed, one solid   [88.3 88.3 11.2] mm
+A_face                   closed, one solid   [53.  52.6  5.6] mm
+A_planet                 closed, one solid   [26.56 26.28 12.8 ] mm
+A_retainer               closed, one solid   [72.8 72.8  1. ] mm
+A_ring                   closed, one solid   [88.3 88.3 31.4] mm
+A_spool                  closed, one solid   [12.96 12.96  2.8 ] mm
+A_sun                    closed, one solid   [28.  28.  28.6] mm
+B_bridge                 closed, one solid   [52.6 52.6 24.4] mm
+B_carrier                closed, one solid   [50.8 50.8 27.2] mm
+B_cup                    closed, one solid   [71.4 71.4 17.2] mm
+B_face                   closed, one solid   [52.6 52.6  5.6] mm
+B_lid                    closed, one solid   [72.8 72.8  2.4] mm
+B_planet                 closed, one solid   [24.6 24.6 17.8] mm
+B_ring                   closed, one solid   [71.9 71.9 37. ] mm
+B_spool                  closed, one solid   [12.96 12.96  7.8 ] mm
+H_register               closed, one solid   [5.9 5.9 2.6] mm
+M_driver                 closed, one solid   [28.  28.  11.2] mm
+M_mount                  closed, one solid   [88.3 88.3  8.2] mm
+M_spacer                 closed, one solid   [88.3 88.3 27.8] mm
+N_clamp                  closed, one solid   [28. 28.  3.] mm
+N_sleeve                 closed, one solid   [28.  28.   5.6] mm
+01_motor                 closed, one solid   [79. 79.  7.] mm
+A_mesh_jig               closed, one solid   [77.2 77.2  5. ] mm
+A_planet                 closed, one solid   [26.56 26.28 12.8 ] mm
+A_planet_0.08            closed, one solid   [26.56 26.29  3.  ] mm
+A_planet_0.10            closed, one solid   [26.56 26.28  3.  ] mm
+A_planet_0.15            closed, one solid   [26.56 26.28  3.  ] mm
+A_ring                   closed, one solid   [72.8 72.8  3. ] mm
+A_sun                    closed, one solid   [18.52 18.52  3.  ] mm
+B_lid                    closed, one solid   [72.8 72.8  2.4] mm
+B_mesh_jig               closed, one solid   [77.2 77.2  5. ] mm
+B_planet                 closed, one solid   [24.6 24.6 17.8] mm
+B_planet_0.08            closed, one solid   [24.6 24.6  3. ] mm
+B_planet_0.10            closed, one solid   [24.6 24.6  3. ] mm
+B_planet_0.15            closed, one solid   [24.6 24.6  3. ] mm
+B_ring                   closed, one solid   [72.8 72.8  3. ] mm
+B_sun                    closed, one solid   [24.6 24.6  3. ] mm
+H_register               closed, one solid   [5.9 5.9 2.6] mm
+journal_check            closed, one solid   [24.94 24.94  4.  ] mm
+link_1.78                closed, one solid   [8. 8. 4.] mm
+link_1.82                closed, one solid   [8. 8. 4.] mm
+link_1.86                closed, one solid   [8. 8. 4.] mm
+M_mount                  closed, one solid   [88.3 88.3  8.2] mm
+motor_AF12.00            closed, one solid   [20. 20.  5.] mm
+motor_AF12.04            closed, one solid   [20. 20.  5.] mm
+motor_AF12.12            closed, one solid   [20. 20.  5.] mm
+motor_AF12.20            closed, one solid   [20. 20.  5.] mm
+N_clamp                  closed, one solid   [28. 28.  3.] mm
+nut_3                    closed, one solid   [16. 16.  3.] mm
+nut_4                    closed, one solid   [16. 16.  3.] mm
+nut_5                    closed, one solid   [16. 16.  3.] mm
+pin_socket               closed, one solid   [8. 8. 4.] mm
+plug_AF12                closed, one solid   [12.   13.86  6.  ] mm
+seat_12.96               closed, one solid   [19. 19.  4.] mm
+seat_13.06               closed, one solid   [19. 19.  4.] mm
+seat_13.16               closed, one solid   [19. 19.  4.] mm
+seat_15.96               closed, one solid   [22. 22.  4.] mm
+seat_16.06               closed, one solid   [22. 22.  4.] mm
+seat_16.16               closed, one solid   [22. 22.  4.] mm
+seat_36.96               closed, one solid   [43. 43.  4.] mm
+seat_37.06               closed, one solid   [43. 43.  4.] mm
+seat_37.16               closed, one solid   [43. 43.  4.] mm
+A_planet_0.08            closed, one solid   [26.56 26.29 12.8 ] mm
+A_planet_0.15            closed, one solid   [26.56 26.28 12.8 ] mm
+B_planet_0.08            closed, one solid   [24.6 24.6 17.8] mm
+B_planet_0.15            closed, one solid   [24.6 24.6 17.8] mm
+M_driver_AF12.04         closed, one solid   [28.  28.  11.2] mm
+M_driver_AF12.20         closed, one solid   [28.  28.  11.2] mm
+Wrist20-R2.step: 112 STEP solids valid after re-import
+A_bridge.step: 1 STEP solids valid after re-import
+A_carrier.step: 1 STEP solids valid after re-import
+A_divider.step: 1 STEP solids valid after re-import
+A_face.step: 1 STEP solids valid after re-import
+A_planet.step: 1 STEP solids valid after re-import
+A_retainer.step: 1 STEP solids valid after re-import
+A_ring.step: 1 STEP solids valid after re-import
+A_spool.step: 1 STEP solids valid after re-import
+A_sun.step: 1 STEP solids valid after re-import
+B_bridge.step: 1 STEP solids valid after re-import
+B_carrier.step: 1 STEP solids valid after re-import
+B_cup.step: 1 STEP solids valid after re-import
+B_face.step: 1 STEP solids valid after re-import
+B_lid.step: 1 STEP solids valid after re-import
+B_planet.step: 1 STEP solids valid after re-import
+B_ring.step: 1 STEP solids valid after re-import
+B_spool.step: 1 STEP solids valid after re-import
+H_register.step: 1 STEP solids valid after re-import
+M_driver.step: 1 STEP solids valid after re-import
+M_mount.step: 1 STEP solids valid after re-import
+M_spacer.step: 1 STEP solids valid after re-import
+N_clamp.step: 1 STEP solids valid after re-import
+N_sleeve.step: 1 STEP solids valid after re-import
+Exported STL midplanes and all installed phases. Rotation is in the carrier frame.
+A j=0.10: 3 planets x 121 samples. Min sun gap 0.0464, ring gap 0.0441 mm.
+A j=0.08: 3 planets x 121 samples. Min sun gap 0.0372, ring gap 0.0348 mm.
+A j=0.15: 3 planets x 121 samples. Min sun gap 0.0696, ring gap 0.0672 mm.
+B j=0.10: 4 planets x 121 samples. Min sun gap 0.0466, ring gap 0.0437 mm.
+B j=0.08: 4 planets x 121 samples. Min sun gap 0.0373, ring gap 0.0345 mm.
+B j=0.15: 4 planets x 121 samples. Min sun gap 0.0696, ring gap 0.0670 mm.
+print: 23 IDs, 36 pieces, 241.87 g estimate
+buy: 24 IDs, 74 pieces, 216.42 g estimate
+Excludes reference motor, brackets and external screws. Solid prints 1.03 g/cm3. Stock mass includes simplified envelopes.

@@ -1,0 +1,8 @@
+object,insertion_from,feature_above_local_Z_mm,swept_OD_mm,bore_mm,diametral_margin_mm
+A_sun,625 front,23.8,4.96,5,0.04
+A_sun,rear bridge,4.2,18.51879,20.2,1.68121
+A_carrier,6805 front incl B sun,7.6,24.94,25,0.06
+A_carrier,B bridge incl B sun,14.6,24.59959,25.4,0.80041
+A_carrier,625 front,40.5,4.96,5,0.04
+B_carrier,both 6805 from output,7.8,24.94,25,0.06
+B_carrier,sleeve from output,7.8,24.94,25.1,0.16

@@ -1,0 +1,6 @@
+bolt,qty,length_mm,nut_depth_mm,past_nut_mm
+H_rear,4,70,2.4,0.4
+H_front,4,60,2.4,0.4
+A_cage_screw,3,25,2.4,0.2
+B_cage_screw,4,30,2.4,0.2
+N_bench,4,30,2.4,0.2

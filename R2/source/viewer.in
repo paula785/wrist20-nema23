@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>__NAME__ · mechanism viewer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px system-ui;color:#163143;background:#eff4f7;display:flex;flex-direction:column;height:100dvh}header,footer{padding:18px 4%;background:#fff}header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}h1{font-size:23px;margin:0 18px 0 0}strong{font-size:12px;letter-spacing:1.4px;color:#316878}small{color:#49657b}header small{margin-left:auto}section{flex:1;position:relative;min-height:240px;background:radial-gradient(white,#e0eaf1)}canvas{position:absolute;width:100%;height:100%;cursor:grab;touch-action:none}aside{position:absolute;bottom:15px;left:4%;pointer-events:none;font-size:13px;color:#36566c}nav{margin-bottom:14px}button,select{padding:9px 14px;border:1px solid #c3d4de;border-radius:8px;font:inherit;background:#fff;color:#15394c;cursor:pointer}button:hover{background:#ebf5f6}#play{background:#106366;color:white;min-width:94px}label{display:flex;align-items:center;gap:7px;margin-left:8px}input{accent-color:#106366}input[type=range]{width:120px}#err{position:absolute;top:40%;left:15%;max-width:70%}#stats{margin-left:auto;font-variant-numeric:tabular-nums}footer small{font-size:13px}.row{justify-content:space-between}@media(max-width:680px){header,footer{padding:11px}label{font-size:13px}aside{font-size:11px}header small{display:none}button,select{padding:6px;font-size:13px}nav{gap:5px}#stats{font-size:12px}}
+</style><header><h1>__NAME__</h1><strong>JOINT 2 &nbsp; / &nbsp; NEMA 23</strong><small>Fixed ring &nbsp; · &nbsp; __RED__:1 &nbsp; · &nbsp; Prototype geometry</small></header>
+<section><canvas></canvas><aside>Drag to orbit &nbsp; · &nbsp; Scroll to zoom &nbsp; · &nbsp; Teal suns   ·   Amber planets   ·   Marine rings</aside><div id="err">Loading the assembly…</div></section>
+<footer><nav><button id="play">Run</button><select id="mode"><option>Cutaway</option><option>Assembled</option>__OPTIONS__<option>Power path</option></select>
+<label>Explode <input id="explode" type="range" min="0" max="100" value="0"></label><label>Input <input id="turn" type="range" min="0" max="__RANGE__" value="0"></label><button id="reset">Reset</button><span id="stats"></span></nav>
+<div class="row"><small>Ideal motion only. Bearings are envelopes. Race spin, loads and deflection are omitted.</small><small>__COUNT__ solids &nbsp; / &nbsp; motor shown · arm and brake excluded</small></div></footer>
+<script>
+const $=id=>document.getElementById(id),can=document.querySelector("canvas"),P=Math.PI,meta=__METADATA__,rows=__ROWS__;
+async function main(){
+const gl=can.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true});
+if(!gl)throw Error("This viewer requires WebGL 2. Open assembly/__NAME__.step in your CAD application instead.");
+const data=await new Response(new Blob([Uint8Array.from(atob("__BYTES__"),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+let prog=gl.createProgram();
+for(let [type,src] of [[gl.VERTEX_SHADER,`#version 300 es
+layout(location=0) in vec3 pos;
+uniform vec3 tr,scale; uniform mat3 view;uniform vec2 rot;out vec3 q;out vec3 world;out float zz;
+void main(){zz=pos.z;world=(tr+vec3(mat2(rot.x,rot.y,-rot.y,rot.x)*pos.xy,pos.z));q=view*world;gl_Position=vec4(scale*q,1.);}`],[gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;in vec3 q;in vec3 world;in float zz;uniform float clip;out vec4 col;uniform vec3 pigment;
+void main(){if(clip<0. && zz < .01-clip)discard;if(clip>.5 && world.x < 0. && world.y > -18.)discard;vec3 n=normalize(cross(dFdx(q),dFdy(q)));vec3 light=normalize(vec3(-.38,.75,.6));float d=clamp(dot(n,light),0.,1.);float s=pow(max(dot(n,normalize(light+vec3(0,0,1))),0.),34.);float f=.52+.43*d+.14*n.y+.12*n.z;col=vec4(pigment*f+.16*s+.08*pow(1.-abs(n.z),3.),1.);}`]]){
+let sh=gl.createShader(type);gl.shaderSource(sh,src);gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));gl.attachShader(prog,sh)}
+gl.linkProgram(prog);gl.useProgram(prog);gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);let u={};for(let n of ['tr','scale','rot','view','pigment','clip'])u[n]=gl.getUniformLocation(prog,n);
+for(let m of Object.values(meta)){
+let [off,n,l]=m; m.vao=gl.createVertexArray();gl.bindVertexArray(m.vao);
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(data,off,n*3),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,3,gl.FLOAT,false,0,0);
+gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint16Array(data,off+12*n,l),gl.STATIC_DRAW)}
+let yaw=.64,pitch=.33,zoom=1,turn=0,run=false,last=0,dirty=true;const sin=Math.sin,cos=Math.cos;
+let colors={alloy:[.65,.745,.79],steel:[.42,.52,.61],brass:[1,.67,.26],case:[.075,.275,.355],cyan:[.06,.73,.68],blue:[.19,.49,.75]};
+function render(){
+const dpr=Math.min(2,devicePixelRatio),w=Math.floor(can.clientWidth*dpr),h=Math.floor(can.clientHeight*dpr);if(can.width!=w||can.height!=h){can.width=w;can.height=h}
+gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+let mode=$('mode').selectedIndex,stage=mode>=2&&mode<=__LAST__,ex=+$('explode').value/100,center=stage?__CENTERS__[mode-2]:__CENTER__;
+let k=zoom*Math.min(w/(stage?86+115*ex:__WIDE__+__WIDE__*1.55*ex),h/(stage?86+90*ex:131+148*ex));
+gl.uniform3f(u.scale,2*k/w,2*k/h,-.001);
+let s=sin(yaw),c=cos(yaw),b=sin(pitch),a=cos(pitch);
+gl.uniformMatrix3fv(u.view,false,[s,b*c,-a*c,0,a,b,c,-b*s,a*s]);
+for(let r of rows){
+let id=r.ID,tag=id[0],arm=id.startsWith('N_'),gear=id.endsWith('_planet'),ring=id.endsWith('_ring');
+let x=+r.X,y=+r.Y,z=+r.Z,spin=+r.theta+turn*P/180*(+r.spin),orbit=turn*P/180*(+r.orbit);
+let mask=false;
+if(stage){
+ if(id.includes('bridge'))continue;
+ let current='ABC'[mode-2],sun=['A_sun','__SUN__'][mode-2];
+ if(id!=sun&&!(tag==current&&(gear||ring||id.includes('pin')||id.includes('planet_bearing')||id.includes('bridge'))))continue;
+}
+if(mode==0){
+ if(/tie|nut|screw|index|button|H_key|H_rear|H_front/.test(id)&&x<0.001)continue;
+ mask=ring||/_cup|_divider|_lid|_shell|retainer|spacer|mount|bridge|_face|plate|carrier|_clamp|_main|_sun/.test(id);
+}
+if(mode==__PATH__&&!(gear||id.includes('carrier')||id.includes('_sun')||id.includes('pin')||id.includes('_clamp')||id.match(/M_driver|M_link/)||id.includes('_hub')))continue;
+gl.uniform1f(u.clip,stage&&id==['A_sun','__SUN__'][mode-2]?[-4.2,__CLIP__][mode-2]:mask?1:0);
+let delta=(z-center)*1.55;
+if(id=='H_key')delta=0;
+if(stage)delta*=.52;
+gl.uniform3f(u.tr,x*cos(orbit)-y*sin(orbit),x*sin(orbit)+y*cos(orbit),z-center+ex*delta);
+gl.uniform2f(u.rot,cos(spin),sin(spin));gl.uniform3fv(u.pigment,colors[r.color]);
+let m=meta[id];gl.bindVertexArray(m.vao);gl.drawElements(gl.TRIANGLES,m[2],gl.UNSIGNED_SHORT,0)}
+$('stats').textContent='Output '+(turn/__RED__).toFixed(1)+'°';}
+function tick(t){if(run){turn=(turn+Math.min(50,t-last)*.36)%__RANGE__;$('turn').value=turn;dirty=true}if(dirty)render();dirty=false;last=t;requestAnimationFrame(tick)}
+function running(v){run=v;$('play').textContent=v?'Pause':'Run'}
+$('play').onclick=()=>running(!run);$('turn').oninput=()=>{running(false);turn=+$('turn').value;dirty=true};
+$('reset').onclick=()=>{yaw=.64;pitch=.33;zoom=1;running(false);turn=0;$('turn').value=0;$('mode').selectedIndex=0;$('explode').value=0;dirty=true};
+$('mode').onchange=()=>{zoom=1;let m=$('mode').selectedIndex;let stage=m>=2&&m<=__LAST__;yaw=stage?P/2:.64;pitch=stage?0:.33;$('explode').value=m==0?0:m==__PATH__?28:0;dirty=true};$('explode').oninput=()=>dirty=true;
+can.onpointerdown=e=>can.setPointerCapture(e.pointerId);can.onpointermove=e=>{if(can.hasPointerCapture(e.pointerId)){yaw+=e.movementX*.01;pitch=Math.min(1.53,Math.max(-1.53,pitch+e.movementY*.01));dirty=true}};
+can.onwheel=e=>{e.preventDefault();zoom=Math.min(6,Math.max(.3,zoom*Math.exp(-e.deltaY*.001)));dirty=true};
+window.onresize=()=>dirty=true;$('err').textContent='';tick(0);}
+main().catch(e=>$('err').textContent=e.message)
+</script></html>
+
+
+
+

@@ -1,3 +1,15 @@
+# Wrist20 R2  /  20:1 NEMA 23 for Joint 2
+
+**[Open the R2 design](R2/README.md)** · [Full R2 ZIP](downloads/Wrist20-R2.zip) · [Fit kit first](downloads/Wrist20-R2-fit-kit.zip) · [Assembly STEP](R2/assembly/Wrist20-R2.step) · [Egypt hardware](R2/BUY.md) · [Build](R2/BUILD.md)
+
+![Wrist20 R2 cutaway](R2/cutaway.png)
+
+R2 uses Ø4 through-pins, a 17.8 mm final gear face, two shorter tie sets, a direct bolted output and an experimental replaceable nylon input link. The estimated reducer mass is 458 g excluding the motor. All custom rigid parts print on FDM. Stock metal hardware requires no machining. Confirm local stock before printing.
+
+**Guarded bench prototype.** The 4.61 N·m case is a calculation. Load capacity and release torque remain untested. Keep the arm independently restrained. R2 has a new mounting pattern. Use files in [R2](R2/) together. The original files at repository root and the section below describe R1 only.
+
+---
+
 # Wrist20 R1  /  NEMA 23 Joint 2 wrist drive
 
 **20:1 · Joint 2 pitch · 8 mm motor shaft · 342 g estimated reducer**

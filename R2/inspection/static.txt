@@ -1,0 +1,1 @@
+112 modelled instances, 405 candidate pairs with overlapping boxes, 0 solid overlaps > 0.0001 cubic mm at home. Faceted geometry. Motor envelope included at zero mass. Thread forms, arm bracket and external mounting screws omitted.
